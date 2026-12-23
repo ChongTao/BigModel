@@ -5,13 +5,11 @@
 1. **跨语言互操作**：让不同语言、不同框架开发的 Agent 能够互相发现、调用和协作（包括a2a、a2a-python等）
 2. **统一协议标准**：提供一套标准化协议（支持 JSON-RPC、gRPC、HTTP Stream 等 transport）
 3. **面向多 Agent 网络的可扩展性**：支持多 Agent 协作、工作流组合，能够处理复杂的分布式 agent 系统
-4. **声明式能力调用**：Agent 可以声明自身的能力 (skills / tools / APIs)，其他 agent 可自动发现并调用这些能力
-   - 避免强耦合，促进 agent 自治性和可组合性
+4. **声明式能力调用**：Agent 可以声明自身的能力 (skills / tools / APIs)，其他 agent 可自动发现并调用这些能力，避免强耦合，促进 agent 自治性和可组合性。
 
 ## 1.1 核心概念
 
-- **AgentCard**
-  - JSON 文档，用于描述 agent 名称、版本、endpoint、支持的 transport、能力声明、认证方式等。
+- **AgentCard**：JSON 文档，用于描述 agent 名称、版本、endpoint、支持的 transport、能力声明、认证方式等。
 
 - **Transport**：A2A 是 transport-agnostic 的协议：JSON-RPC（HTTP POST）、gRPC、SSE / Streaming- 
 
