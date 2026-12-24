@@ -57,6 +57,7 @@ Context Engineering 通常涉及以下能力：
 ### 1.3 与 Prompt Engineering 的区别
 
 Prompt Engineering 主要设计任务指令、示例和输出要求；Context Engineering 还要决定本次调用需要哪些历史、检索资料、工具结果、记忆和运行状态。Prompt 是上下文的一部分，二者在应用中通常协同设计。
+![](https://assets.claude.com/40cb719b19a16e6b505519933a19250177f25bb8.png?w=1440&q=70&fm=webp&fit=max)
 
 ### 1.4 上下文组成示意
 
@@ -335,25 +336,11 @@ Context Conflict 指的是：上下文里同时存在多份相互矛盾的信息
 
 ## 五、参考资料
 
-### 仓库内文档
-
-- [Prompt Engineering](01%20Prompt%20Engineering.md)
-- [对话模板与上下文装配](02%20对话模板与上下文装配.md)
-- [上下文压缩](04%20上下文压缩.md)
-- [Prompt Cache](05%20Prompt%20Cache.md)
-- [RAG 架构](../../02%20检索与RAG/RAG流程/02%20RAG架构.md)
-- [RAG 评测](../../02%20检索与RAG/RAG流程/07%20RAG评测.md)
-
-### OpenAI Docs 官方文档
-
 - [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering)
 - [Conversation state](https://developers.openai.com/api/docs/guides/conversation-state)
 - [Compaction](https://developers.openai.com/api/docs/guides/compaction)
 - [Retrieval](https://developers.openai.com/api/docs/guides/retrieval)
 - [Tool search](https://developers.openai.com/api/docs/guides/tools-tool-search)
 - [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices)
-
-### 其他实践资料
-
 - [Anthropic：Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
 - [LangChain：Context engineering for agents](https://www.langchain.com/blog/context-engineering-for-agents)
