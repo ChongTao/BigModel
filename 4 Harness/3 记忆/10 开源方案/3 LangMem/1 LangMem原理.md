@@ -10,8 +10,7 @@
 - **memory tools + background manager**
 - **围绕 LangGraph store 的长期记忆工具层**
 
-它不是一个完整托管平台，也不是独立的 memory runtime。  
-它更强调：**给现有 agent 加上“记”和“查”的能力**。
+它不是一个完整托管平台，也不是独立的 memory runtime。它更强调：**给现有 agent 加上“记”和“查”的能力**。
 
 ### 1.1 核心价值
 
@@ -62,8 +61,7 @@ LangMem 提供的核心能力之一，是让 Agent 可以显式使用工具来�
 
 ### 2.3 存储模型
 
-LangMem 自身不是数据库。  
-它更像“记忆逻辑层”，而底层持久化通常依赖：
+LangMem 自身不是数据库。它更像“记忆逻辑层”，而底层持久化通常依赖：
 
 - LangGraph store
 - 自定义 BaseStore
@@ -93,8 +91,7 @@ LangMem 自身不是数据库。
 
 ### 3.1 已经在用 LangGraph / LangChain
 
-这是 LangMem 最自然的场景。  
-如果系统已经在 LangGraph 上构建，LangMem 会比单独引入一个外部 memory 平台更顺。
+这是 LangMem 最自然的场景。如果系统已经在 LangGraph 上构建，LangMem 会比单独引入一个外部 memory 平台更顺。
 
 ### 3.2 需要轻量加记忆能力
 
@@ -109,16 +106,3 @@ LangMem 自身不是数据库。
 ### 3.3 想自己控制存储层
 
 如果你更希望自己选数据库、自己定义 namespace、自己治理 memory schema，LangMem 的自由度也比较高。
-
-
-## 5 总结
-
-可以把 LangMem 理解为：
-
-> 一套给 Agent 增加长期记忆能力的轻量工具箱，而不是一个重型记忆平台。
-
-它最重要的价值不在“统一托管所有 memory”，而在于：
-
-- 让记忆能力可以像工具一样接入 agent
-- 把 hot path 和记忆后台整理拆开
-- 让 LangGraph / 自定义 store 更容易获得长期记忆能力

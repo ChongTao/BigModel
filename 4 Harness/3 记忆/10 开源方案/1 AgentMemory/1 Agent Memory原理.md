@@ -1,6 +1,6 @@
 # AgentMemory 原理
 
-[AgentMemory](https://github.com/rohitg00/agentmemory) 的价值不在于“保存聊天记录”，而在于将可复用信息以独立于当前上下文窗口的形式保存，并在 Agent 决策时按需取回。本页用 Agent Memory 的通用实现框架解释应关注的内部机制。
+[AgentMemory](https://github.com/rohitg00/agentmemory) 的价值不在于“保存聊天记录”，而在于将可复用信息以独立于当前上下文窗口的形式保存，并在 Agent 决策时按需取回。
 
 ## 1 系统架构
 
